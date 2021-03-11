@@ -1,5 +1,5 @@
 An overview which version of each programming language is supported and also available packages.
-- Python 3.8
+- Python 3.9
 
   [Python packages](/dodona-edu/universal-judge/wiki/Python)
 - Java 11
